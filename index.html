@@ -10,118 +10,64 @@
 
   <header>
     <div class="header-inner">
-      <div class="logo"> КнигаЛенд</div>
+      <div class="logo">📚 КнигаЛенд</div>
       <nav>
         <ul>
           <li><a href="index.html" class="nav-link active">Каталог</a></li>
-          <li><a href="pages/Cart.html" class="nav-link">Кошик <span class="badge">3</span></a></li>
+          <li><a href="pages/Cart.html" class="nav-link">Кошик <span class="badge">0</span></a></li>
           <li><a href="pages/Account.html" class="nav-link">Мій акаунт</a></li>
         </ul>
       </nav>
+      <!-- Кнопка "Увійти" вставляється через auth.js -->
     </div>
   </header>
 
   <main>
+
+    <!-- СЕКЦІЯ 1: Рекомендації — for loop генерує 3 випадкові книги при кожному завантаженні -->
+    <section class="section section--recommended">
+      <h2 class="section-title">⭐ Рекомендації дня</h2>
+      <p class="section-desc">Список оновлюється при кожному завантаженні сторінки</p>
+      <div class="books-grid" id="recommendedGrid">
+        <p style="color:var(--text-light)">Завантаження...</p>
+      </div>
+    </section>
+
+    <!-- СЕКЦІЯ 2: Повний каталог — динамічно з books.json -->
     <section class="section">
       <h2 class="section-title">Каталог книг</h2>
       <p class="section-desc">Оберіть книгу з нашої колекції — понад 5 000 найменувань у різних жанрах.</p>
-
-      <div class="books-grid">
-
-        <article class="book-card">
-          <img src="https://placehold.co/300x400/2c1a0e/f5e6c8?font=georgia&text=Тигролови%0AІван+Багряний" alt="Тигролови" />
-          <div class="book-info">
-            <h3>Тигролови</h3>
-            <p class="author">Іван Багряний</p>
-            <div class="rating">★★★★★ <span>5.0</span></div>
-            <p class="price">249 грн</p>
-            <button class="btn-add">Додати до кошика</button>
-          </div>
-        </article>
-
-        <article class="book-card">
-          <img src="https://covers.openlibrary.org/b/isbn/9780451524935-M.jpg" alt="1984" />
-          <div class="book-info">
-            <h3>1984</h3>
-            <p class="author">Джордж Орвелл</p>
-            <div class="rating">★★★★★ <span>4.9</span></div>
-            <p class="price">199 грн</p>
-            <button class="btn-add">Додати до кошика</button>
-          </div>
-        </article>
-
-        <article class="book-card">
-          <img src="https://covers.openlibrary.org/b/isbn/9780156012195-M.jpg" alt="Маленький принц" />
-          <div class="book-info">
-            <h3>Маленький принц</h3>
-            <p class="author">Антуан де Сент-Екзюпері</p>
-            <div class="rating">★★★★☆ <span>4.8</span></div>
-            <p class="price">179 грн</p>
-            <button class="btn-add">Додати до кошика</button>
-          </div>
-        </article>
-
-        <article class="book-card">
-          <img src="https://placehold.co/300x400/2c1a0e/f5e6c8?font=georgia&text=Кобзар%0AТарас+Шевченко" alt="Кобзар" />
-          <div class="book-info">
-            <h3>Кобзар</h3>
-            <p class="author">Тарас Шевченко</p>
-            <div class="rating">★★★★★ <span>5.0</span></div>
-            <p class="price">220 грн</p>
-            <button class="btn-add">Додати до кошика</button>
-          </div>
-        </article>
-
-        <article class="book-card">
-          <img src="https://covers.openlibrary.org/b/isbn/9780439708180-M.jpg" alt="Гаррі Поттер" />
-          <div class="book-info">
-            <h3>Гаррі Поттер і філософський камінь</h3>
-            <p class="author">Дж. К. Роулінг</p>
-            <div class="rating">★★★★★ <span>4.9</span></div>
-            <p class="price">299 грн</p>
-            <button class="btn-add">Додати до кошика</button>
-          </div>
-        </article>
-
-        <article class="book-card">
-          <img src="https://placehold.co/300x400/2c1a0e/f5e6c8?font=georgia&text=Тіні+забутих%0Aпредків" alt="Тіні забутих предків" />
-          <div class="book-info">
-            <h3>Тіні забутих предків</h3>
-            <p class="author">Михайло Коцюбинський</p>
-            <div class="rating">★★★★☆ <span>4.7</span></div>
-            <p class="price">159 грн</p>
-            <button class="btn-add">Додати до кошика</button>
-          </div>
-        </article>
-
+      <div class="books-grid" id="catalogGrid">
+        <p style="color:var(--text-light)">Завантаження...</p>
       </div>
 
       <div class="catalog-features">
         <h3>Переваги магазину</h3>
         <ul>
-          <li> Безкоштовна доставка від 500 грн</li>
-          <li> Повернення протягом 14 днів</li>
-          <li> Оплата карткою або накладеним платежем</li>
-          <li> Доставка по всій Україні (Нова пошта, Укрпошта)</li>
-          <li> Подарункове пакування</li>
+          <li>📦 Безкоштовна доставка від 500 грн</li>
+          <li>🔄 Повернення протягом 14 днів</li>
+          <li>💳 Оплата карткою або накладеним платежем</li>
+          <li>🇺🇦 Доставка по всій Україні (Нова пошта, Укрпошта)</li>
+          <li>🎁 Подарункове пакування</li>
         </ul>
       </div>
     </section>
+
   </main>
 
   <footer>
     <div class="footer-inner">
       <div class="footer-col">
-        <h4> КнигаЛенд</h4>
+        <h4>📚 КнигаЛенд</h4>
         <p>Найбільший онлайн-магазин книг в Україні. Понад 5 000 найменувань у наявності.</p>
       </div>
       <div class="footer-col">
         <h4>Контакти</h4>
         <ul>
-          <li> вул. Книжкова 12, Київ</li>
-          <li> +38 (044) 123-45-67</li>
-          <li> <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="96fff8f0f9d6fdf8eff1f7faf7f8f2b8e3f7">[email&#160;protected]</a></li>
-          <li> Пн–Пт: 9:00–18:00</li>
+          <li>📍 вул. Книжкова 12, Київ</li>
+          <li>📞 +38 (044) 123-45-67</li>
+          <li>✉️ info@knygaland.ua</li>
+          <li>🕐 Пн–Пт: 9:00–18:00</li>
         </ul>
       </div>
       <div class="footer-col">
@@ -133,4 +79,13 @@
         </ul>
       </div>
     </div>
-    <div class="footer-bottom
+    <div class="footer-bottom">
+      <p>© 2026 КнигаЛенд. Усі права захищені.</p>
+    </div>
+  </footer>
+
+  <!-- ВАЖЛИВО: auth.js першим, потім main.js -->
+ <script src="src/css/js/auth.js"></script>
+<script src="src/css/js/main.js"></script>
+</body>
+</html>

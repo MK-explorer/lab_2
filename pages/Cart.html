@@ -10,85 +10,44 @@
 
   <header>
     <div class="header-inner">
-      <div class="logo"> КнигаЛенд</div>
+      <div class="logo">📚 КнигаЛенд</div>
       <nav>
         <ul>
           <li><a href="../index.html" class="nav-link">Каталог</a></li>
-          <li><a href="Cart.html" class="nav-link active">Кошик <span class="badge">3</span></a></li>
+          <li><a href="Cart.html" class="nav-link active">Кошик <span class="badge">0</span></a></li>
           <li><a href="Account.html" class="nav-link">Мій акаунт</a></li>
         </ul>
       </nav>
+      <!-- Кнопка "Увійти" вставляється через auth.js -->
     </div>
   </header>
 
   <main>
     <section class="section">
-      <h2 class="section-title">Кошик</h2>
-      <p class="section-desc">Товари, які ви додали до кошика.</p>
+      <h2 class="section-title">🛒 Кошик</h2>
 
       <div class="cart-container">
+
+        <!-- Список товарів — генерується cart.js -->
         <div class="cart-items">
-
-          <div class="cart-item">
-            <img src="https://placehold.co/300x400/2c1a0e/f5e6c8?font=georgia&text=Тигролови%0AІван+Багряний" alt="Тигролови" />
-            <div class="cart-item-info">
-              <h4>Тигролови</h4>
-              <p class="author">Іван Багряний</p>
-              <p class="item-price">249 грн</p>
-            </div>
-            <div class="cart-item-actions">
-              <div class="quantity-control">
-                <button class="qty-btn">−</button>
-                <span class="qty">1</span>
-                <button class="qty-btn">+</button>
-              </div>
-              <button class="btn-remove">🗑 Видалити</button>
-            </div>
-          </div>
-
-          <div class="cart-item">
-            <img src="https://covers.openlibrary.org/b/isbn/9780451524935-M.jpg" alt="1984" />
-            <div class="cart-item-info">
-              <h4>1984</h4>
-              <p class="author">Джордж Орвелл</p>
-              <p class="item-price">199 грн</p>
-            </div>
-            <div class="cart-item-actions">
-              <div class="quantity-control">
-                <button class="qty-btn">−</button>
-                <span class="qty">2</span>
-                <button class="qty-btn">+</button>
-              </div>
-              <button class="btn-remove">🗑 Видалити</button>
-            </div>
-          </div>
-
-          <div class="cart-item">
-            <img src="https://covers.openlibrary.org/b/isbn/9780439708180-M.jpg" alt="Гаррі Поттер" />
-            <div class="cart-item-info">
-              <h4>Гаррі Поттер і філософський камінь</h4>
-              <p class="author">Дж. К. Роулінг</p>
-              <p class="item-price">299 грн</p>
-            </div>
-            <div class="cart-item-actions">
-              <div class="quantity-control">
-                <button class="qty-btn">−</button>
-                <span class="qty">1</span>
-                <button class="qty-btn">+</button>
-              </div>
-              <button class="btn-remove">🗑 Видалити</button>
-            </div>
-          </div>
-
+          <p style="color:var(--text-light)">Завантаження...</p>
         </div>
 
+        <!-- Підсумок — оновлюється в реальному часі (Завдання 3) -->
         <div class="cart-summary">
-          <h3>Підсумок</h3>
-          <div class="summary-row"><span>Товари (4 шт):</span><span>947 грн</span></div>
-          <div class="summary-row"><span>Доставка:</span><span>Безкоштовно</span></div>
-          <div class="summary-row total"><span>Разом:</span><span>947 грн</span></div>
+          <h3>Підсумок замовлення</h3>
+          <div class="summary-row">
+            <span>Товари (0 шт):</span><span>0 грн</span>
+          </div>
+          <div class="summary-row">
+            <span>Доставка:</span><span>75 грн</span>
+          </div>
+          <div class="summary-row total">
+            <span>Разом:</span><span>75 грн</span>
+          </div>
           <button class="btn-order">Оформити замовлення</button>
         </div>
+
       </div>
     </section>
   </main>
@@ -96,16 +55,16 @@
   <footer>
     <div class="footer-inner">
       <div class="footer-col">
-        <h4> КнигаЛенд</h4>
+        <h4>📚 КнигаЛенд</h4>
         <p>Найбільший онлайн-магазин книг в Україні. Понад 5 000 найменувань у наявності.</p>
       </div>
       <div class="footer-col">
         <h4>Контакти</h4>
         <ul>
-          <li> вул. Книжкова 12, Київ</li>
-          <li> +38 (044) 123-45-67</li>
-          <li> info@knygaland.ua</li>
-          <li> Пн–Пт: 9:00–18:00</li>
+          <li>📍 вул. Книжкова 12, Київ</li>
+          <li>📞 +38 (044) 123-45-67</li>
+          <li>✉️ info@knygaland.ua</li>
+          <li>🕐 Пн–Пт: 9:00–18:00</li>
         </ul>
       </div>
       <div class="footer-col">
@@ -122,5 +81,8 @@
     </div>
   </footer>
 
+  <!-- ВАЖЛИВО: auth.js першим, потім cart.js -->
+  <script src="../src/css/js/auth.js"></script>
+<script src="../src/css/js/cart.js"></script>
 </body>
 </html>

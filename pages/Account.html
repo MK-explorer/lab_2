@@ -4,20 +4,21 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>КнигаЛенд — Мій акаунт</title>
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="../src/css/styles.css" />
 </head>
 <body>
 
   <header>
     <div class="header-inner">
-      <div class="logo"> КнигаЛенд</div>
+      <div class="logo">📚 КнигаЛенд</div>
       <nav>
         <ul>
-          <li><a href="index.html" class="nav-link">Каталог</a></li>
-          <li><a href="cart.html" class="nav-link">Кошик <span class="badge">3</span></a></li>
-          <li><a href="account.html" class="nav-link active">Мій акаунт</a></li>
+          <li><a href="../index.html" class="nav-link">Каталог</a></li>
+          <li><a href="Cart.html" class="nav-link">Кошик <span class="badge">0</span></a></li>
+          <li><a href="Account.html" class="nav-link active">Мій акаунт</a></li>
         </ul>
       </nav>
+      <!-- Кнопка "Увійти" вставляється через auth.js -->
     </div>
   </header>
 
@@ -27,66 +28,31 @@
 
       <div class="account-container">
 
+        <!-- Профіль — оновлюється account.js залежно від авторизації -->
         <div class="account-profile">
-          <div class="avatar"></div>
-          <h3>Петренко Петро</h3>
-          <p class="email">petro.petrenko@email.com</p>
-          <p class="member-since">Учасник з: Лютий 2023</p>
+          <div class="avatar">👤</div>
+          <h3>Гість</h3>
+          <p class="email">—</p>
+          <p class="member-since">—</p>
 
           <div class="account-settings">
             <h4>Налаштування</h4>
             <ul>
-              <li><a href="#"> Редагувати профіль</a></li>
-              <li><a href="#"> Змінити пароль</a></li>
-              <li><a href="#"> Адреси доставки</a></li>
-              <li><a href="#"> Способи оплати</a></li>
-              <li><a href="#"> Сповіщення</a></li>
+              <li><a href="#">✏️ Редагувати профіль</a></li>
+              <li><a href="#">🔒 Змінити пароль</a></li>
+              <li><a href="#">📦 Адреси доставки</a></li>
+              <li><a href="#">💳 Способи оплати</a></li>
+              <li><a href="#">🔔 Сповіщення</a></li>
             </ul>
           </div>
         </div>
 
+        <!-- Історія покупок — генерується account.js динамічно -->
         <div class="purchase-history">
           <h3>Історія покупок</h3>
-
-          <div class="order-card">
-            <div class="order-header">
-              <span class="order-num">Замовлення #10234</span>
-              <span class="order-date">12 лютого 2026</span>
-              <span class="order-status delivered">Доставлено</span>
-            </div>
-            <ul class="order-items">
-              <li>Кобзар — Тарас Шевченко × 1 — <strong>220 грн</strong></li>
-              <li>Маленький принц × 2 — <strong>358 грн</strong></li>
-            </ul>
-            <p class="order-total">Сума: 578 грн</p>
-          </div>
-
-          <div class="order-card">
-            <div class="order-header">
-              <span class="order-num">Замовлення #9871</span>
-              <span class="order-date">3 грудня 2025</span>
-              <span class="order-status delivered">Доставлено</span>
-            </div>
-            <ul class="order-items">
-              <li>1984 — Джордж Орвелл × 1 — <strong>199 грн</strong></li>
-            </ul>
-            <p class="order-total">Сума: 199 грн</p>
-          </div>
-
-          <div class="order-card">
-            <div class="order-header">
-              <span class="order-num">Замовлення #9512</span>
-              <span class="order-date">14 жовтня 2025</span>
-              <span class="order-status processing">В обробці</span>
-            </div>
-            <ul class="order-items">
-              <li>Тигролови — Іван Багряний × 1 — <strong>249 грн</strong></li>
-              <li>Гаррі Поттер і філософський камінь × 1 — <strong>299 грн</strong></li>
-            </ul>
-            <p class="order-total">Сума: 548 грн</p>
-          </div>
-
+          <!-- Заповнюється account.js -->
         </div>
+
       </div>
     </section>
   </main>
@@ -94,24 +60,24 @@
   <footer>
     <div class="footer-inner">
       <div class="footer-col">
-        <h4> КнигаЛенд</h4>
+        <h4>📚 КнигаЛенд</h4>
         <p>Найбільший онлайн-магазин книг в Україні. Понад 5 000 найменувань у наявності.</p>
       </div>
       <div class="footer-col">
         <h4>Контакти</h4>
         <ul>
-          <li> вул. Книжкова 12, Київ</li>
-          <li> +38 (044) 123-45-67</li>
-          <li> info@knygaland.ua</li>
-          <li> Пн–Пт: 9:00–18:00</li>
+          <li>📍 вул. Книжкова 12, Київ</li>
+          <li>📞 +38 (044) 123-45-67</li>
+          <li>✉️ info@knygaland.ua</li>
+          <li>🕐 Пн–Пт: 9:00–18:00</li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>Навігація</h4>
         <ul>
-          <li><a href="index.html">Каталог</a></li>
-          <li><a href="cart.html">Кошик</a></li>
-          <li><a href="account.html">Мій акаунт</a></li>
+          <li><a href="../index.html">Каталог</a></li>
+          <li><a href="Cart.html">Кошик</a></li>
+          <li><a href="Account.html">Мій акаунт</a></li>
         </ul>
       </div>
     </div>
@@ -120,5 +86,7 @@
     </div>
   </footer>
 
+  <script src="../src/css/js/auth.js"></script>
+<script src="../src/css/js/account.js"></script>
 </body>
 </html>
